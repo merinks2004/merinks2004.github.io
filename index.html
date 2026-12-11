@@ -4,87 +4,68 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Home | Merin K S</title>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;700&display=swap" rel="stylesheet">
 </head>
 <body>
-
-<nav>
-  <strong>Merin K S</strong>
-  <a href="index.html" aria-current="page">Home</a>
-  <a href="about.html">About</a>
-  <a href="projects.html">Projects</a>
-  <a href="contact.html">Contact</a>
-</nav>
-
+<nav><strong>Merin K S</strong><div><a href="index.html" aria-current="page">Home</a><a href="about.html">About</a><a href="projects.html">Projects</a><a href="contact.html">Contact</a></div><a class="btn" href="contact.html">Start a project ↗</a></nav>
 <main>
 <header class="hero">
-  <div>
-    <h1><span>Ideas in.</span><span>Working</span><span class="lime">web apps out.</span></h1>
-    <p class="badge">Open to freelance work and entry-level roles</p>
-    <p class="intro"><b>Hi, I’m Merin.</b> I turn ideas into useful web apps with Python and Django.</p>
-    <div class="actions">
-      <a class="btn" href="projects.html">See my work</a>
-      <a class="btn outline" href="contact.html">Let’s talk</a>
+  <video autoplay muted loop playsinline aria-hidden="true"><source src="bg.mp4" type="video/mp4"></video>
+  <h1>Ideas in.<br><span>Working web apps out.</span></h1>
+  <p>Python and Django development for students, startups and small businesses.</p>
+</header>
+<section>
+  <h2 class="line">Hey, I’m Merin.</h2>
+  <div class="two reveal">
+    <div class="portrait">
+      <img src="photo.jpg" alt="Merin K S">
+      <p>Merin K S<small>Python Full Stack Developer</small></p>
+    </div>
+    <div>
+      <p class="big">I turn ideas into useful web apps with Python and Django, from the database to the screen.</p>
+      <div class="stats">
+        <div><small>BASED IN</small><b>Kerala</b>India</div>
+        <div><small>STUDIED</small><b>B.Tech CSE</b>2026</div>
+        <div><small>LIVE NOW</small><b>1 project</b>GrandhaShare</div>
+      </div>
+      <a class="btn" href="about.html">More about me ↗</a>
     </div>
   </div>
-  <div class="code" aria-hidden="true">
-<pre><i>class</i> Merin:
-    role = <b>"Full stack developer"</b>
-    place = <b>"Kerala, India"</b>
-    stack = [<b>"Python"</b>, <b>"Django"</b>,
-             <b>"MySQL"</b>]
-    open_to_work = <i>True</i>
-
-    <i>def</i> build(self, idea):
-        <i>return</i> <b>"working web app"</b></pre>
-  </div>
-</header>
-
-<div class="marquee" aria-hidden="true">
-  <div>
-    <span>Python</span><span>Django</span><span>MySQL</span><span>REST APIs</span><span>AI features</span>
-    <span>Python</span><span>Django</span><span>MySQL</span><span>REST APIs</span><span>AI features</span>
-    <span>Python</span><span>Django</span><span>MySQL</span><span>REST APIs</span><span>AI features</span>
-    <span>Python</span><span>Django</span><span>MySQL</span><span>REST APIs</span><span>AI features</span>
-  </div>
-</div>
-
+</section>
 <section>
-  <h2 class="reveal">What I can build</h2>
-  <div class="grid">
-    <div class="card reveal"><h3>Web apps</h3><p>Logins, search, uploads and dashboards with Django.</p></div>
-    <div class="card reveal"><h3>APIs</h3><p>Secure REST APIs with documentation.</p></div>
-    <div class="card reveal"><h3>AI features</h3><p>Gemini or local AI models added to your app.</p></div>
+  <h2 class="line">Selected work</h2>
+  <div class="two">
+    <article class="work reveal">
+      <div class="pic"><img src="books.jpg" alt="GrandhaShare"></div>
+      <h3>GrandhaShare</h3>
+      <p>A textbook exchange where Kerala students buy, swap or donate used books.</p>
+      <div class="tags"><span>Django</span><span>REST API</span><span>SQLite</span><span>Gemini</span></div>
+      <div class="links"><a href="https://merinks.pythonanywhere.com">Live demo ↗</a><a href="https://github.com/merinks2004/grandhashare">View code ↗</a></div>
+    </article>
+    <article class="work reveal">
+      <div class="pic"><img src="baby.jpg" alt="NeoNest"></div>
+      <h3>NeoNest</h3>
+      <p>A co-developed app to track a child’s growth, milestones and vaccines.</p>
+      <div class="tags"><span>Django</span><span>Bootstrap</span><span>Ollama</span></div>
+      <div class="links"><a href="https://github.com/merinks2004/neonest">View code ↗</a></div>
+    </article>
   </div>
 </section>
-
 <section>
-  <h2 class="reveal">Selected work</h2>
+  <h2 class="line">What I can help you with</h2>
   <div class="grid">
-    <article class="card reveal">
-      <h3>GrandhaShare</h3>
-      <p>A textbook exchange where Kerala students buy, swap or donate used books, with AI help for listings and search.</p>
-      <p class="tags">Django, REST API, SQLite, Gemini</p>
-      <a href="https://merinks.pythonanywhere.com">Live demo</a>
-      <a href="https://github.com/merinks2004/grandhashare">Code</a>
-    </article>
-    <article class="card reveal">
-      <h3>NeoNest</h3>
-      <p>A co-developed academic app for tracking a child’s growth and vaccines, with a Q&amp;A assistant on a local model.</p>
-      <p class="tags">Django, Bootstrap, Ollama</p>
-      <a href="https://github.com/merinks2004/neonest">Code</a>
-    </article>
+    <div class="card reveal"><h3>Websites</h3><p>Web apps with logins, search and dashboards.</p></div>
+    <div class="card reveal"><h3>APIs</h3><p>REST APIs and integrations.</p></div>
+    <div class="card reveal"><h3>Back end</h3><p>Databases, Django features and AI add-ons.</p></div>
   </div>
 </section>
 </main>
-
 <footer>
-  <h2>Have an idea? Let’s build it.</h2>
-  <a class="btn" href="contact.html">Start a project</a>
-  <p><a href="https://github.com/merinks2004">GitHub</a> &nbsp; <a href="https://linkedin.com/in/merin-k-s-495b37240">LinkedIn</a></p>
+<h2>Have an idea?<br><span>Let’s build it.</span></h2>
+<a class="btn" href="contact.html">Start a project ↗</a>
+<p><a href="https://github.com/merinks2004">GitHub</a> &nbsp; <a href="https://linkedin.com/in/merin-k-s-495b37240">LinkedIn</a> &nbsp; <a href="mailto:merinbt85@gmail.com">Email</a></p>
 </footer>
-
 <script src="script.js"></script>
 </body>
 </html>
